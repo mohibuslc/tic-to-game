@@ -2,6 +2,8 @@ import { useState } from "react";
 
 
 // Fix 1: Rename the function to start with an uppercase letter
+
+// doing update of gitHub 
 function GameFun({value , onclickValue}) {
 
   
